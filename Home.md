@@ -6,7 +6,13 @@ By writing ``npm i jc-codes`` command!
 
 - How can i use the package ?
 
-require the package then write ``<packagename>.use(<codenumber>,<options>);``
+require the package then write ``<packagename>.setClient(<client>);``
+
+
+then write the code you wanna exec ``<packagename>.add(<codenumber>[,<options>])``
+
+
+then exec it! ``<packagename>.exec()``
 
 Ex. 
 ```js
