@@ -7,18 +7,20 @@
 - You can add a custom reply!
 
 
-### What is the code number ?
+### Code Number:
 
 ``1``
 
-### What are the arguments ?
+### Rquired arguments:
 
 **client:** The client of discord!
 
-**message:** Custom message content to reply **[ Optional ]**
+### Optional arguments:
+
+**message:** Custom message content to reply
 
 
-### Ex. 
+### Example: 
 
 ```js
 const Discord = require('discord.js');
