@@ -1,19 +1,23 @@
-## What it does ?
+### What it does ?
+
 - Replying to the member who did write "ping".
 
-## What you can do ?
-- You can add a custome reply!
+### What you can do ?
+
+- You can add a custom reply!
 
 
-## What is the code number ?
+### What is the code number ?
+
 ``1``
 
-## What are the arguments ?
-**client: ** The client of discord!
-**message: ** Custome message to reply ( Optional )
+### What are the arguments ?
+
+**client:** The client of discord!
+**message:** Custom the message content to reply [ Optional ]
 
 
-## Ex. 
+### Ex. 
 
 ```js
 const Discord = require('discord.js');
