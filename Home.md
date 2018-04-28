@@ -1,10 +1,14 @@
-Welcome to the JC-Codes wiki!
+**Welcome to the JC-Codes wiki!**
+
+
 
 - How can i install the package ?
+
 
 By writing ``npm i jc-codes`` command!
 
 - How can i use the package ?
+
 
 require the package then write ``<packagename>.setClient(<client>);``
 
@@ -14,7 +18,9 @@ then write the code you wanna exec ``<packagename>.add(<codenumber>[,<options>])
 
 then exec it! ``<packagename>.exec()``
 
-Ex. 
+
+### Example: 
+
 ```js
 const Discord = require('discord.js');
 const jc = require('jc-codes');
