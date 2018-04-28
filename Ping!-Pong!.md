@@ -15,7 +15,7 @@
 
 **client:** The client of discord!
 
-**message:** Custom the message content to reply [ Optional ]
+**message:** Custom message content to reply [ Optional ]
 
 
 ### Ex. 
