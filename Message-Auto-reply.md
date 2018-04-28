@@ -14,6 +14,7 @@
 **(String) reply:** If there message found contains the message above, what'll it reply?
 
 **(Number) type:** Type of replying ( either replying with mention or not )
+
 ``1: With mention``
 ``2: Without mention``
 
