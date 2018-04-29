@@ -21,6 +21,11 @@
 
 - **(String) removeRole:** `Role ID` The role to remove to member.
 
+- **(Number) spam:** `Milliseconds` The anti-spam dealy
+
+- **(String) spamMessage:** `Content` The anti-spam message, it comes when someone spamming
+
+
 ### Example: 
 
 ```js
@@ -29,7 +34,7 @@ const jc = require('jc-codes');
 const client = new Discord.client();
 
 jc.setClient( client ) // Put client
-jc.add('onMessage', { message: 'ping', reply: '[user], Pong!' }); // Using onMessage code, example for ping pong,
+jc.add('onMessage', { message: 'ping', reply: '[user], Pong!', spam: 5000, spamMessage: "[user], Don't spam please"  }); // Using onMessage code, example for ping pong & anti-spam,
 jc.exec( ); // Exec codes
 
 client.login('token');
