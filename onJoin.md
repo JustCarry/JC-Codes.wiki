@@ -8,13 +8,13 @@
 
 ### Required arguments:
 
-- **(String) channel:** Channel id ( This channel will used for send the message below )
+- **(String) channel:** [ Channel ID ] This channel will used for send the message below.
 
-- **(String) message:** Greeting message
+- **(String) message:** [ Content ] Greeting message.
 
 ### Optional arguments:
 
-- **(String) role:** Add role to member who did join.
+- **(String) role:** [ Role ID ] Add role to member who did join.
 
 ### Example: 
 
