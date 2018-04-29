@@ -48,4 +48,15 @@ jc.add( 'onMessage',{
 );
 ```
 
+And there way to use function instead of arguments:
+
+```js
+jc.add( 'onMessage', {
+	func: function ( message ){
+		if( message.content == 'ping' ){
+			message.reply( 'Pong!' );
+		}
+	}
+});
+```
 
