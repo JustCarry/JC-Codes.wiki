@@ -27,8 +27,9 @@ const jc = require('jc-codes');
 const client = new Discord.client();
 
 jc.setClient( client ) // Put client
-jc.add(1, { message: 'ping', reply: 'Pong!', type: 1 }); // Using ping pong code
-jc.add(2, { channel: 'channel-id', message: 'Welcome [user]! We hope to enjoy with our server' }); // Using greeting code
+jc.add('onMessage', { message: 'ping', reply: '[user], Pong!' }); // Using onMessage code, example for ping pong,
+jc.add('onJoin', { message: 'Welcome there, [user] have joined to our server', channel: 'channel-id', role: jc.getRole('New member', 'guild-id') } )
+jc.getRole('New member', 'guild-id'); // Returns the id of 'New member' role
 jc.exec( ); // Exec codes
 
 client.login('token');
