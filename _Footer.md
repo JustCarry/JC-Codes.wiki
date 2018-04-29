@@ -1,1 +1,1 @@
-**``Please read [here](https://github.com/JustCarry/JC-Codes/wiki/Options) before use``** 
+**Please read https://github.com/JustCarry/JC-Codes/wiki/Options use** 
