@@ -1,17 +1,20 @@
-### When it work?
+### When it works?
 
 - When member join!
 
-### Code Number:
+### Code Name:
 
-``2``
+``onJoin``
 
-### Rquired arguments:
+### Required arguments:
 
 - **(String) channel:** Channel id ( This channel will used for send the message below )
 
 - **(String) message:** Greeting message
 
+### Optional arguments:
+
+- **(String) role:** Add role to member who did join.
 
 ### Example: 
 
@@ -21,8 +24,7 @@ const jc = require('jc-codes');
 const client = new Discord.client();
 
 jc.setClient( client ) // Put client
-jc.add(2, { channel: 'channel-id', message: 'Welcome [user]! We hope to enjoy with our server' }); // Using greeting code
-// Result: When someone join, it'll send 'Welcome @someone! We hope to enjoy with our server' in channel what did you write
+jc.add('onJoin', { message: 'Welcome there, [user] have joined to our server', channel: 'channel-id', role: jc.getRole('New member', 'guild-id') } )
 
 jc.exec( ); // Exec codes
 
