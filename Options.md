@@ -38,23 +38,12 @@ jc.add( 'onMessage',
 ```
 
 And here another example for optional arguments:
-```js
-jc.add( 'onMessage',
-{
-	message: "Hi",
-	reply: "Hi, how are you doing?"
-
-});
-```
-
-And here another example for one more time options:
-
 
 ```js
 jc.add( 'onMessage',{
 		message: "I want role!",
 		reply: "You ask for it, you got it!",
-		role: 'role-id'
+		role: 'role-id' // this is optional argument
 	}
 );
 ```
