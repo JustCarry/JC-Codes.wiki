@@ -11,12 +11,15 @@
 
 - **(String) message:** `Content` The message to check
 
-- **(String) reply:** `Content` If there message found contains the message above, what'll it reply?
+- **(String) reply:** `Content` The reply message.
 
-``Note: Use [user] to mention``
+**``Note: Use [user] to mention``**
 
+### Optional arguments:
 
+- **(String) addRole:** `Role ID` The role to add to member.
 
+- **(String) removeRole:** `Role ID` The role to remove to member.
 
 ### Example: 
 
