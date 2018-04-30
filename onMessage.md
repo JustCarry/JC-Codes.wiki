@@ -31,7 +31,7 @@
 ```js
 const Discord = require('discord.js');
 const jc = require('jc-codes');
-const client = new Discord.client();
+const client = new Discord.Client();
 
 jc.setClient( client ) // Put client
 jc.add('onMessage', { message: 'ping', reply: '[user], Pong!', spam: 5000, spamMessage: "[user], Don't spam please"  }); // Using onMessage code, example for ping pong & anti-spam,
