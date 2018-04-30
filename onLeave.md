@@ -18,7 +18,7 @@
 ```js
 const Discord = require('discord.js');
 const jc = require('jc-codes');
-const client = new Discord.client();
+const client = new Discord.Client();
 
 jc.setClient( client ) // Put client
 jc.add('onLeave', { message: 'Bye, goodbye [user]', channel: '437170573982957568' });
