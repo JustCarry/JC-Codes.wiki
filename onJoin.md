@@ -24,7 +24,7 @@ const jc = require('jc-codes');
 const client = new Discord.Client();
 
 jc.setClient( client ) // Put client
-jc.add('onJoin', { message: 'Welcome there, [user] have joined to our server', channel: 'channel-id', role: 'role-id' } )
+jc.add('onJoin', { message: 'Welcome there, [user] have joined to our server, You\'ve invited by [inviter]', channel: 'channel-id', role: 'role-id' } )
 
 jc.exec( ); // Exec codes
 
