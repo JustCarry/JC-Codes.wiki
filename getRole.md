@@ -5,7 +5,7 @@
 
 **( String ) roleName:** ``Code name`` The code name, to use it!
 
-### Notice:
+### Notices:
 
 - You don't need to write all of role name you can write some of it.
 
