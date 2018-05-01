@@ -23,14 +23,14 @@ const client = new Discord.Client();
 
 jc.setClient( client ) // Put client
 client.on( 'ready', ( ) =>{
-jc.add('onMessage', { 
-	func: function ( message ) {
-		if( message.content == 'myInviter' ) {
-			message.channel.send( 'Your inviter is: ' + jc.getInviter ( message.member ).username ); 
+	jc.add('onMessage', { 
+		func: function ( message ) {
+			if( message.content == 'myInviter' ) {
+				message.channel.send( 'Your inviter is: ' + jc.getInviter ( message.member ).username ); 
+			}
 		}
-	}
-});
-jc.exec( ); // Exec codes
+	});
+	jc.exec( ); // Exec codes
 });
 
 client.login('token');
